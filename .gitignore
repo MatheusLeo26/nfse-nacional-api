@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.vscode/
+.env
+
+# Certificados Digitais e Chaves Privadas (SEGURANÇA MÁXIMA)
+*.pfx
+*.p12
+*.pem
+*.key
+*.crt
+certs/*
+!certs/.gitkeep
+
+# Dados sensíveis e saídas
+output/
+*.log
+progresso.json
+evidencias/
+data/*.xlsx
+data/enderecos_tomadores.json
+legacy_itugiss/*.xlsx
